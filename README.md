@@ -28,6 +28,16 @@
 
 ---
 
+## 📊 Інтерактивний дашборд Tableau
+
+Натисніть на зображення для переходу до інтерактивного дашборду.
+
+[![Sales Dashboard](sales_dashboard.png)](https://public.tableau.com/app/profile/igor.khytsenko/viz/SalesDashbord_17796322410960/SalesDashboard)
+
+---
+
+---
+
 ---
 
 ---

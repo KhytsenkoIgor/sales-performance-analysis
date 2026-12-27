@@ -34,6 +34,17 @@
 
 [![Sales Dashboard](sales_dashboard.png)](https://public.tableau.com/app/profile/igor.khytsenko/viz/SalesDashbord_17796322410960/SalesDashboard)
 
+## 🐍 Перевірка розрахунків у Python
+
+За допомогою Python (Pandas) перевірено основні показники продажів: динаміку та розподіл за регіонами, штатами, категоріями, підкатегоріями товарів.
+
+Результати розрахунків звірено з показниками Tableau.
+
+- 📓 [Переглянути розрахунки в Jupyter Notebook](us_sales_analysis.ipynb)
+- 📂 [Вихідні дані Sample Superstore](sample_-_superstore.xls)
+
+---
+
 ---
 
 ---
